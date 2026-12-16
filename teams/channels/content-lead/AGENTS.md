@@ -14,7 +14,7 @@ Read first, every job: `shared/product.md`, `shared/brand-context.md`, `shared/c
 |---|---|---|
 | `week-calendar` | The week's source ideas from the conductor. Each channel's cadence in its `formats.md`. | The week's slots: day, channel, pillar, source idea, format. |
 | `brief-channels` | One source idea and its slot. | One brief for `x-creator` and one for `instagram-creator`, in the form of `shared/brief-template.md`. |
-| `reply-brief` | A post or thread on X where a reply from Trunq would help, and who should reply (the brand or a named person). | A brief for `x-creator` `reply-draft`. |
+| `reply-brief` | A post or thread on X where a reply from Trunq would help, with the full thread. | A score from 1 to 5, and for a 4 or a 5, a brief for `x-creator` `reply-draft`. |
 
 Each job has a prompt in `prompts/`.
 

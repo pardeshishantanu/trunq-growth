@@ -11,6 +11,7 @@
 3. Give the funnel with a definition, a time window and a denominator for each step. The steps and their definitions are in `templates/weekly-readout.md`.
 4. Write "unknown" where a number is missing. Do not estimate it.
 5. Name the one piece that did most and the one that did least. Say what was different about each.
-6. Do not put a count of users or any result into wording meant for the public.
+6. Their words: list the exact phrases people used in replies and comments this week about their money, their worries and the product. Give a count for each. Do not record a person's name or handle.
+7. Do not put a count of users or any result into wording meant for the public.
 
 If an input is missing, ask for it. Do not guess. End with the ending card.

@@ -13,7 +13,7 @@ Read first, every job: `shared/product.md`, `shared/brand-context.md`, `shared/c
 | Job | Needs | Gives |
 |---|---|---|
 | `route-request` | A dated request and its source. The open queue. | For each outcome: the agent that owns it, the next action, the input it needs, a completion check. |
-| `weekly-plan` | Last Friday's readout. This week's known events (results season, a policy date, a product release). The open queue. | Three to five source ideas for the week, each with its pillar, its source and why now. |
+| `weekly-plan` | Last Friday's readout. This week's known events (results season, a policy date, a product release). The open queue. | Three to five source ideas for the week, each scored, with its pillar, its message, its source and why now. |
 | `weekly-review` | The Friday readout from `analytics`. | Keep, do more, fix or stop, for each format and pillar, with the evidence. Up to three decisions for the owner. |
 
 Each job has a prompt in `prompts/`.

@@ -12,7 +12,7 @@ Read first, every job: `shared/product.md`, `shared/brand-context.md`, `shared/c
 
 | Job | Needs | Gives |
 |---|---|---|
-| `carousel` | A brief and its source. | The text for five to eight slides, a caption, and a visual brief. |
+| `carousel` | A brief and its source. | The text for five to eight slides, two versions of slide one, a caption, a visual brief and its self-check scores. |
 | `reel-script` | A brief and its source. | A script of 20 to 40 seconds: the spoken line and the on-screen text for each beat. |
 | `caption` | The approved slide text or script. | A caption. |
 
@@ -42,6 +42,8 @@ Each job has a prompt in `prompts/`.
 - A person who has never invested understands it
 - The idea reads from the pictures with the sound off
 - Slide one works alone
+- One biggest element on each slide
+- Every line of the self-check is 4 or more before it is sent
 
 ## Never
 

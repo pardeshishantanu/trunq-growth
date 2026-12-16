@@ -22,4 +22,8 @@ Definitions set 16 December 2026. Change them only when the product's events dif
 - Did most: <piece>. What was different:
 - Did least: <piece>. What was different:
 
+## Their words
+| Phrase people used | Count | About (worry, need, the product) |
+|---|---|---|
+
 ## Unknown this week

@@ -76,6 +76,21 @@ It does not publish, send, spend or contact anyone.
 | Call to action on company posts | Jay to confirm | The working decision above |
 | Launcher and scheduler | Jay | The firm is run by hand |
 
+## Where the craft in the roles comes from
+
+Ideas were adapted for Trunq. No text was copied.
+
+| Source | What was taken | Where it is |
+|---|---|---|
+| Brand-building-skills, `brand-voice` (MIT) | Tone as positions on lines, writing rules, tone by channel, before-and-after pairs, a never-say list | `shared/brand-context.md` |
+| Brand-building-skills, `brand-messaging` (MIT) | One core message, three messages each with a proof, a lead message for each reader | `shared/brand-context.md`, `brief-channels` |
+| Brand-building-skills, `target-audience` (MIT) | The job people hire the product for, what starts the search, what makes them hesitate, who it is not for, their own words | `shared/product.md`, the readout |
+| FutureSearch example pipeline, news content skill | Score candidates before choosing; favour what is surprising and also real news; drop what cannot be sourced; give a person two real options | `weekly-plan`, `post`, `carousel` |
+| FutureSearch example pipeline, classifier and proposer | Structured questions and a 1 to 5 score before replying; a reply strategy; the strip test | `reply-brief`, `reply-draft` |
+| FutureSearch example pipeline, graphics generator | A title that takes a view; one biggest element; a scored self-check with a limit on attempts | `carousel`, `reel-script` |
+
+Not taken: their sardonic humour (Trunq is calm) and anything that needs a named security or a result.
+
 ## Growing it
 
 Add a folder to its team; nothing moves or is renamed. Next teams, in order: `search/`, `brand/`, `studio/`, then `intelligence/`, `lifecycle/`, `b2b/`. See `shared/routing.md`.

@@ -74,6 +74,79 @@ Two examples from the kit of the right and the wrong register:
 
 The "do" line is how the product talks to one customer about their own holding. A public post never names a security with a view; see `shared/compliance.md`, rule 1.
 
+## Messaging house
+
+Version 1, 16 December 2026. The owner can change it. Messaging is not copy: it is what every piece is built from. Every piece carries one of the three messages, and every message rests on a proof that is in the list of allowed claims.
+
+**Core message:** Trunq helps anyone with money in the market know that it is looked after: each kind of money sits in its own trunq, a team watches it, and nothing moves without your yes.
+
+| # | Message | Proof (from the live site and `shared/compliance.md`) |
+|---|---|---|
+| 1 | **A place for each kind of money.** Money you cannot lose does not sit with money you are taking a chance on. | Five kinds of trunq, each with its own limit |
+| 2 | **Someone is watching while you are not.** You hear about what changed, why, and whether there is anything to do. | A morning check of the news against what you hold. A watch on the companies you own. Alerts you set in plain words |
+| 3 | **You stay in charge.** | The money stays in your own broker account. Nothing moves without your yes. For options, the largest possible loss is shown first |
+
+Which message to lead with, by reader:
+
+| Reader | Lead with | Because |
+|---|---|---|
+| New to investing, small amount | 1 | They do not know where to start. A named place for each kind of money is a start |
+| Large or mixed portfolio | 2 | They cannot keep up with what they own |
+| Sceptic, or burned before | 3 | Their fear is that something happens without asking |
+
+## Tone
+
+Voice stays the same. Tone moves a little by channel. Where Trunq sits on each line:
+
+| Line | Where | In practice | Sounds like |
+|---|---|---|---|
+| Casual to formal | Casual side, never sloppy | Contractions are fine. Slang is not | "That's it. Nothing to do today." |
+| Calm to energetic | Calm | No exclamation marks. No capitals for effect | "Rates were left unchanged. Most people expected that." |
+| Serious to witty | Serious, with a dry hook | One wry line at the top. Then plain | "Your savings and your hunches should not share a room." |
+| Simple to expert | Simple | Expertise shows as exactness, not vocabulary | "It fell 1.4%, the most in a month." |
+| Distant to warm | Warm, like a colleague | Talk to one person. Do not gush | "You asked us to tell you when this moved. It moved." |
+
+Figures in examples in this file are invented to show the form.
+
+## Writing rules
+
+- Sentences: most under fifteen words. One idea in each.
+- Punctuation: no exclamation marks. No dash where a full stop or a comma will do. No ellipsis.
+- Capitals: sentence case for headlines. No words in capitals for effect.
+- Numbers: always numerals. Rupees as ₹6,200 and ₹1.5 lakh. Percent to one decimal place. Every number has a source and a date.
+- Voice: active. "The team checked", not "a check was done".
+- Emoji: none.
+- Hashtags: none on X. Up to six general ones on Instagram.
+- Humour: dry, in the hook only. Never at the reader's expense. Never about losing money.
+
+## By channel
+
+| Channel | Tone moves to | Length | First line does |
+|---|---|---|---|
+| X post | Driest and shortest | 280 characters or fewer | States the fact or the surprise |
+| X thread | Same, with room for the reasoning | 3 to 6 parts | Stands alone |
+| X reply | The tone of the thread, one step calmer | 1 to 3 sentences | Answers the question |
+| Instagram carousel | Warmest and simplest | 15 words or fewer on a slide | Makes a person stop |
+| Instagram reel | Spoken, as to one person | 20 to 40 seconds | Says the finding in two seconds |
+| Bio | Plain | One line | Says what Trunq is |
+
+## Before and after
+
+| Off-brand | On-brand | Why |
+|---|---|---|
+| "Markets crashed today! Here is what smart investors are doing." | "The index fell 1.4% today, the most in a month. Money with a date on it sits badly next to money that can wait." | A fact, then the idea of separate trunqs. No alarm, no instruction |
+| "Our AI agents manage your portfolio 24/7 so you don't have to." | "You were asleep at six. Someone was already reading the news against what you own." | Someone is at work. The banned word is not needed. No claim to manage |
+| "Sign up now. Limited early access." | "We changed alerts this week. You now write them in plain words. trunq.in" | A company post shows one real thing, then one plain pointer |
+| "Trunq users are seeing great results." | "Trunq promises no result, and it can be wrong. It tells you what changed and why, then waits for your yes." | No social proof, no performance. The honest half is the pitch |
+
+## Never say
+
+- Hollow praise: revolutionary, game-changing, world-class, smart investors, next-level.
+- False urgency: now, hurry, don't miss, last chance, before it's too late.
+- Fear: "you are losing money every day", "most investors get this wrong".
+- Promises, results, counts of users. See `shared/compliance.md`.
+- "Agent", "bot". Product words nobody outside knows.
+
 ## Content pillars
 
 1. **Events.** Something in the market or the news this week, at index, sector or economy level, and what it means for a kind of trunq.

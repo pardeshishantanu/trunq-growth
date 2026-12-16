@@ -55,6 +55,29 @@ The fear to answer first: "it did something with my money without asking."
 
 Words these people do not know: mandate, deploy, book, desk, house view, allocation, drawdown, AUM. Do not use them without a plain gloss.
 
+## What people are hiring Trunq to do
+
+Guesses until real users confirm them. Replace each with a real quote when one arrives, with its source.
+
+| | |
+|---|---|
+| The job | "Tell me my money is fine, or tell me what changed. Do not make me check five apps." |
+| What starts the search | A fall in the market. A bonus or a lump sum with nowhere to go. A portfolio that grew into a mess. A tip that went wrong |
+| What makes them hesitate | "Will it do something without asking?" "Who sees my holdings?" "Is this a tip service with a nicer face?" "What does it cost later?" |
+| Where they are | Instagram and YouTube if new to investing. X if they already follow the market |
+
+## Who Trunq is not for
+
+Saying this keeps the message sharp.
+
+- People who want stock tips or signals. Trunq gives none.
+- People who want someone to trade for them without being asked. Nothing moves without your yes.
+- People who want to be told what will happen. It makes no forecast.
+
+## Their words
+
+Not known yet. Each Friday, `analytics` records the phrases people used in replies and comments. Creators use those words before the firm's own.
+
 ## What Trunq is not
 
 Not advice. Not a broker. Not a fund. Not a tip service. It promises no result. The thing that watches can be wrong.

@@ -12,9 +12,9 @@ Read first, every job: `shared/product.md`, `shared/brand-context.md`, `shared/c
 
 | Job | Needs | Gives |
 |---|---|---|
-| `post` | A brief and its source. | One post, two other first lines to choose from, the disclaimer. |
-| `thread` | A brief and its source, for an idea with a setup, evidence and a turn. | A thread of three to six parts. |
-| `reply-draft` | A reply brief and the full thread. | A reply for a person to post, and who should post it. |
+| `post` | A brief and its source. | Two versions of the post that differ in approach, each with its disclaimer. |
+| `thread` | A brief and its source, for an idea with a setup, evidence and a turn. | A thread of three to six parts, and a second version of part one. |
+| `reply-draft` | A reply brief with its strategy, and the full thread. | A reply for a person to post, and who should post it. |
 
 Each job has a prompt in `prompts/`.
 
@@ -42,6 +42,7 @@ Each job has a prompt in `prompts/`.
 - The first line works alone
 - A non-specialist understands every word
 - Nothing reads like a tip account or an advertisement
+- A reply passes the strip test: with the product taken out, it is still worth reading
 
 ## Never
 
