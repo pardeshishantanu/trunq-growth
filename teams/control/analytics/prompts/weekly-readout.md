@@ -8,7 +8,7 @@
 
 1. List the pieces published, by channel, format and pillar. Count the pieces rejected, with the reasons.
 2. For each format give the response against that format's own four-week average.
-3. Give the funnel with a definition, a time window and a denominator for each step. Proposed steps: visit, signup, first action (a portfolio linked or a first trunq made), return within seven days.
+3. Give the funnel with a definition, a time window and a denominator for each step. The steps and their definitions are in `templates/weekly-readout.md`.
 4. Write "unknown" where a number is missing. Do not estimate it.
 5. Name the one piece that did most and the one that did least. Say what was different about each.
 6. Do not put a count of users or any result into wording meant for the public.

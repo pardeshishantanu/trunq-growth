@@ -34,7 +34,7 @@ Each job has a prompt in `prompts/`.
 
 ## Must ask the owner
 
-- The definition of each funnel step; the ones above are proposed
+- A change to the definition of a funnel step; the definitions are in `templates/weekly-readout.md`
 - Adding any tracking tool to the site or the product
 
 ## Quality bar

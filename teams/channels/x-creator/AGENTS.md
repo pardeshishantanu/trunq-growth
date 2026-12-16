@@ -47,6 +47,7 @@ Each job has a prompt in `prompts/`.
 
 - Post, reply, like, follow or message
 - Start without a brief and a source
+- Use the word "agent" or "bot" in a public piece
 - Write the daily market post; SOCIAL_PUBLISHER does
 - Use a question as a headline, a countdown, or "Thread" with an emoji
 - Use a dash where a new sentence or a comma will do

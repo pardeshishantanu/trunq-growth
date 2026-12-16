@@ -47,9 +47,12 @@ Each job has a prompt in `prompts/`.
 
 - Post, reply, like, follow or message
 - Start without a brief and a source
+- Use the word "agent" or "bot" in a public piece
 - Show a chart of returns, a figure of profit or a named security
 - Show a real user's portfolio; an example is marked as an example
 - Use bulls, bears, coins or stock-chart clip art
+- Use gold as a fill or as text, or green for anything but money that went up
+- Redraw the logo or the mascot
 
 ## How a job ends
 

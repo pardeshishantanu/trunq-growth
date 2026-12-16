@@ -1,6 +1,6 @@
 # The product: Trunq
 
-Sources: the live site trunq.in (read 16 December 2026) and the owner's statements in December 2026. Where the two differ, both are shown. Update this file when the product changes. Every agent reads it first.
+Sources: the live site trunq.in (read 16 December 2026), the brand kit (15 December 2026) and the owner's statements. The owner has ruled that the language on trunq.in is final. Update this file when the product changes. Every agent reads it first.
 
 ## In one line
 
@@ -11,8 +11,8 @@ The owner's words: "I can keep my money in a pot, give different goals and risks
 | Part | What it is |
 |---|---|
 | A trunq | A pot for one kind of money. Each trunq has its own goal, its own risk, its own money limit and a line where buying stops. |
-| Kinds of trunq | Safe money, Steady growth, Income, Dated goal, Themes, Bets, F&O and Commodities. |
-| A keeper | The one that watches a trunq. Each trunq has one to three. A keeper watches the holdings and the news, suggests changes with its reasons, and writes a brief. |
+| Kinds of trunq | Grow over years, Keep safe, Take a chance, Regular income, A goal. |
+| The team | The specialists that watch a trunq. They watch the holdings and the news, suggest changes with their reasons, and write a brief. In public copy: "team", "specialists" or "keeper". Never "agent". |
 | Two ways in | Link a portfolio you already have, and it is read and sorted into trunqs. Or put in new money or set a goal, and a trunq is made. There is no onboarding wizard. |
 | Jobs | Things a person asks Trunq to watch: a price move, news on a company, a screen. It alerts with its reasoning. |
 | Ask | A person can ask questions about their own money in plain words. |
@@ -70,9 +70,6 @@ As of October 2026 the firm was not registered with SEBI as an investment advise
 - Any return, profit or performance figure. Not for practice money either.
 - Which brokers are supported. The older list is not confirmed for Trunq.
 
-## A gap for the owner to settle
+## The idea to get across
 
-The live site speaks of a team of 26 specialists. The positioning now in work speaks of a trunq and its keeper. Until the owner settles it:
-
-- Brand lines, bios and hooks use the trunq and keeper language in `shared/brand-context.md`.
-- Feature descriptions stay true to what the site shows.
+You keep your money in a trunq, and someone is actively taking care of it. The owner's rule: the word "agent" is not used. The feeling of someone at work on your money still has to come through.

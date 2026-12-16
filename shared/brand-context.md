@@ -1,21 +1,47 @@
 # Brand context
 
-Status: **working draft, December 2026.** The owner is settling the positioning. An agent does not change this file. It proposes a change in its delivery.
+Status: **set by the owner, 16 December 2026.** Built from the brand kit in `shared/brand-kit/` (version 1.0, 15 December 2026), the live site trunq.in, and the owner's decisions. The language on trunq.in is final. If this file and the kit differ on the look, the kit wins. An agent does not change this file. It proposes a change in its delivery.
+
+## The idea
+
+You keep your money in a trunq, and someone is actively taking care of it.
+
+- **Tagline:** A team for your money.
+- **Site headline:** A team that watches what you own.
+- **Personality:** calm, plain-spoken, watchful, warm, exact.
+- **What a person should feel:** my money is looked after, and it works harder. Relief. For everyone, not only large amounts.
 
 ## Name
 
 - **Trunq** is the company, the product and the mark. Said "trunk". Site: trunq.in.
 - A **trunq** (small t) is a pot of money. The plural is trunqs.
 
-## Positioning direction
+## The five trunqs
 
-The owner's premise: someone can be put to watch your money, and that money is kept in a trunq.
+Use these names in public. Each has its own colour (see "Colour").
 
-The direction the owner prefers is "Walls": each kind of money is kept apart, in its own trunq, with its own limit. Bets stay away from savings.
+| Trunq | For |
+|---|---|
+| Grow over years | Money you will not need soon |
+| Keep safe | Money that must not fall |
+| Take a chance | Money you can afford to lose |
+| Regular income | Money that should pay you |
+| A goal | Money with a date on it |
 
-What a person should feel: **my money works harder**, and relief. Calm, patient, trustworthy. For everyone.
+## Words
 
-A portfolio score is not the product.
+| Use | Do not use |
+|---|---|
+| trunq, trunqs | pot, bucket, wallet (as the name of the thing) |
+| team, specialists, "someone watching your money", keeper | **agent**, bot |
+| watches, looks after, checks, tells you | manages, trades for you, invests for you |
+| your yes (for approval) | permission, authorisation |
+| your broker (for where the money is) | our platform, our custody |
+
+- **The word "agent" is not used in any public piece.** The idea still has to come through: someone is working on your money while you are not looking.
+- **"AI":** not in a hook, a tagline or a bio. It may be used in an education piece when it is the honest explanation of how the team works. Never hide or deny that the team is software when the question is asked.
+- The word "elephant" and the mascot's name do not appear in brand lines. The mascot appears in pictures.
+- Words people do not know (mandate, deploy, book, desk, allocation, drawdown) are replaced with plain ones.
 
 ## Lines the owner has picked
 
@@ -24,43 +50,90 @@ A portfolio score is not the product.
 
 When the owner gives a phrase as a direction, write new lines from the idea. Do not repeat his words.
 
-## Words
-
-| Use | Do not use |
-|---|---|
-| trunq, trunqs | pot, bucket, wallet (as the name of the thing) |
-| keeper, guard | agent, bot, AI, in brand lines, bios, hooks and taglines |
-| watches, looks after, keeps apart | manages, trades for you, invests for you |
-| your yes, your broker, your money | our clients, our users |
-
-- The words "elephant" and the mascot's name do not appear in positioning or brand lines. The mascot can appear in pictures.
-- **Open:** may education posts say "AI" when they explain how a keeper works? Default until the owner rules: say "keeper" and explain what it does.
-
 ## Voice
 
-Constant on every channel. Tone changes by channel; see each creator's `templates/formats.md`.
+**Essence, from the kit:** a steady colleague who tells you only what matters.
 
 | We are | We are not |
 |---|---|
-| Plain. One idea in a sentence. Words a smart non-specialist knows | Jargon-led |
-| Specific. A real number, a real event, a real example | Vague |
-| Unhurried. No urgency, no scarcity, no countdown | Hyped. No alarm emoji, no "huge" |
-| Honest about being wrong. Say what would change the view | Promissory. Never what will happen or what you will get |
-| A narrator. Something happened; here is what it means for a trunq | An adviser. Never what the reader should do with a security |
-| Dry and a little witty | Loud or cute |
+| Plain. Short sentences. Words a smart non-specialist knows | Jargon-led |
+| Specific. The real number, the real event | General statements |
+| Calm. No urgency, no scarcity, no countdown | Hyped. No "markets are buzzing" |
+| Exact about what changed, why, and whether there is anything to do | Vague. "Nothing to do" is a correct message |
+| Honest about being wrong | Promissory. No forecast written as a fact |
+| A narrator of what happened | An adviser. No buy or sell instruction, no tip |
 
-**Open:** the owner wants a voice "like CRED". The older voice guide is calm and plain. Default: plain and calm first, with wit in the hook only.
+- **Wit:** allowed in the hook only. Dry, never loud. The body stays plain.
+- **Reference for product language:** the wording on trunq.in. Describe a feature the way the site does.
+
+Two examples from the kit of the right and the wrong register:
+
+| Do | Do not |
+|---|---|
+| "Crude up 1.8% overnight. Your Reliance should open higher. Nothing to do." | "Markets are buzzing! Here is what smart investors do next." |
+
+The "do" line is how the product talks to one customer about their own holding. A public post never names a security with a view; see `shared/compliance.md`, rule 1.
 
 ## Content pillars
 
 1. **Events.** Something in the market or the news this week, at index, sector or economy level, and what it means for a kind of trunq.
-2. **Education.** One idea explained simply: why money needs walls, what a keeper watches, a word people do not know.
+2. **Education.** One idea explained simply: why money needs separate trunqs, what the team watches, a word people do not know.
 3. **Company.** What Trunq built, changed or got wrong this week. Show it; do not sell it.
 
-## Look
+## Logo
 
-- Type: Figtree for sans.
-- Logo: the stencil wordmark where the q reaches a dot.
-- Earlier brand system: an ink line drawing of the mascot with one flat blue-grey shape (#B9C3D1) on ivory.
-- No bulls, no bears, no stock-chart clip art, no piles of coins.
-- **Open:** the final brand kit. Until it is ready, creators describe the visual in words and the owner makes it.
+Files: `shared/brand-kit/logo/`. Avatar and link preview: `shared/brand-kit/social/`.
+
+- The wordmark is "trunq" in stencil letters. The stem of the q reaches for one coin.
+- Use the symbol (the q and the coin) alone only where the name is already present: the avatar, the app icon.
+- Letters in Ink on a light ground, in White on Ink. The coin is the gold mark.
+- Clear space: the height of the letter u on all sides. Smallest wordmark: 88 px wide.
+- Do not stretch, rotate, recolour, add a shadow or outline, move the coin, put the logo on gold, or set other text beside it as part of the logo.
+
+## Colour
+
+Tokens: `shared/brand-kit/tokens/tokens.json` and `tokens.css`. Trunq has no loud brand colour: deep ink on calm grounds, with one small gold mark.
+
+| Name | Value | Use |
+|---|---|---|
+| Ink | #10122A | Logo, headings |
+| Second line | #4A5068 | The quieter second line of a heading |
+| Body text | #3B4057 | Paragraphs |
+| Meta text | #565B70 | Labels, dates |
+| Gold mark | #E7C27A | The coin in the logo. A mark only |
+| Team blue | #3A67C9 | The team: a status dot, "working". The token is named `agent-blue`; the word stays out of copy |
+| Up green | #2E7D4F | Money that went up. No other use |
+| Down | #B23A2E | Money that went down, on marketing pieces |
+| Card | #FFFFFF | Content sits on white cards |
+| Line | #E3E6EF | Dividers, card edges |
+
+| Trunq | Colour | Tint |
+|---|---|---|
+| Grow over years | #2F7A70 | #E3F1EE |
+| Keep safe | #4A6A9E | #E4EBF6 |
+| Take a chance | #7A5A9E | #EEE7F6 |
+| Regular income | #8A6D2F | #F4EDDC |
+| A goal | #2E6E8E | #E1EEF4 |
+
+- **Grounds:** Dawn, Lilac, Aqua, Peach and Pink (the gradients in the tokens). One ground for one piece. Content on white cards.
+- **Rules:** gold is never a fill, a background or text. Green is only for money that went up. The team is blue, never green. A trunq colour is not used for another purpose in the same piece.
+
+## Type
+
+- **Figtree** (400, 500, 600): headings, figures, labels, anything that looks like the product.
+- **Newsreader** (400, 400 italic, 500): editorial text and campaign headlines. Italic for the second clause of a headline.
+- Display: Figtree 500, letter spacing -0.045em. Label: Figtree 600, capitals, letter spacing 0.14em. Figures always in Figtree.
+
+## Pictures
+
+- The mascot is the line-drawn elephant in ink strokes with one flat blue-grey shape. Do not redraw it in another style.
+- Icons: line icons, one stroke weight, Ink.
+- Do not use: stock photographs of traders, charts as decoration, piles of coins or notes, rockets, bulls and bears.
+
+## Motion
+
+Files: `shared/brand-kit/motion/`.
+
+- The logo reveal is one motion: every part draws itself; the coin is always last. Nothing slides, fades up, bounces, spins or changes size.
+- In a reel, use the reveal once, as the closing card. `trunq-splash-reveal-9x16.mp4` is the vertical file.
+- Do not loop the reveal.

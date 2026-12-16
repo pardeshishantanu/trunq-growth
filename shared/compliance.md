@@ -21,7 +21,7 @@ Jay decides compliance policy. Only he can relax a rule here, with the date reco
 | 11 | No call to action on a market post | "sign up", "join", "get started" on a post about the market | the link in the bio |
 | 12 | The disclaimer is present | none | see below |
 
-Rule 11: site pages and emails may carry a call to action. **Open for Jay:** may a company post (pillar 3) carry one? Default: no.
+Rule 11: a post about the market (pillar 1) or an education post (pillar 2) never carries a call to action. A company post (pillar 3) may carry one plain line that points to trunq.in, with the full disclaimer. Site pages and emails may carry a call to action. This is the owner's working decision of 16 December 2026. **Jay to confirm before launch.**
 
 ## Disclaimers
 
@@ -58,3 +58,4 @@ Paid ads, PR, work with influencers, rewards for referrals. An agent that is ask
 | Date | Change | Who |
 |---|---|---|
 | 2026-12-16 | File created from the rules in `plexis-growth/compliance/modes.md`, restated for Trunq | draft, not yet ruled |
+| 2026-12-16 | Rule 11: a company post may carry one plain call to action | Shantanu (working decision). Jay to confirm |

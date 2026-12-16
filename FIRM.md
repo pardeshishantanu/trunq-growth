@@ -8,7 +8,8 @@ A small firm of AI agents that plans, writes, checks and measures Trunq's conten
 FIRM.md
 shared/
   product.md             what Trunq is; every agent reads it first
-  brand-context.md       positioning, words, voice, pillars, look
+  brand-context.md       the idea, words, voice, pillars, logo, colour, type
+  brand-kit/             the brand kit v1.0: guidelines, logo, icon, social, tokens, motion, splash
   compliance.md          what may leave the firm
   routing.md             who is called, when, and whom they call
   brief-template.md      the form every handoff uses
@@ -48,24 +49,32 @@ It does not publish, send, spend or contact anyone.
 
 ## To start
 
-1. Read `shared/product.md` and `shared/brand-context.md`. Correct what is wrong. They were drafted from the live site and the owner's notes.
-2. Settle the open items below that block writing.
-3. Run one week by hand: open each agent folder as a session, give it its job prompt, and pass the ending card to the next agent.
-4. Then choose a scheduler.
+1. Read `shared/product.md` and `shared/brand-context.md`. Correct what is wrong.
+2. Run one week by hand: open each agent folder as a session, give it its job prompt, and pass the ending card to the next agent.
+3. Then choose a scheduler.
 
-## Open items
+## Decided on 16 December 2026
 
-| Item | Whose | Blocks |
+| Item | Decision |
+|---|---|
+| The idea | You keep your money in a trunq, and someone is actively taking care of it |
+| The word "agent" | Not used in any public piece. Use "team", "specialists", "keeper" |
+| Product language | The wording on trunq.in is final |
+| Voice | Calm and plain. Wit in the hook only |
+| "AI" | Not in hooks, taglines or bios. Allowed in an education piece as the honest explanation |
+| Call to action | None on market or education posts. One plain line on a company post. Jay to confirm |
+| Cadence | X: one post each weekday and one thread a week. Instagram: two carousels and one reel a week |
+| Funnel | Visit, signup, first action, return. Definitions in the analytics readout template |
+| Look | The brand kit in `shared/brand-kit/` |
+
+## Still open
+
+| Item | Whose | Until then |
 |---|---|---|
-| SEBI registration status today | Owner | `shared/compliance.md` |
-| May a company post carry a call to action | Jay | company posts at launch |
-| "Team of 26 specialists" on the site, or "a trunq and its keeper" | Owner | brand lines |
-| May education posts say "AI" | Owner | pillar 2 |
-| Voice: calm and plain, or closer to CRED | Owner | every creator |
-| Cadence for each channel | Owner | the calendar |
-| Funnel step definitions | Owner | the readout |
-| Launcher and scheduler | Jay | running without a person |
-| Final brand kit | Owner | Instagram visuals |
+| SEBI registration status today | Owner | All of `shared/compliance.md` applies |
+| Price | Jay | No piece states a price |
+| Call to action on company posts | Jay to confirm | The working decision above |
+| Launcher and scheduler | Jay | The firm is run by hand |
 
 ## Growing it
 
