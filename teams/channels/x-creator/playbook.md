@@ -158,7 +158,7 @@ The strategy lists eight decisions. Until each is made, the stricter reading app
 | Desk posts with one tap | A person approves each one |
 | Replies and mentions | A person sends each one. The list of accounts is not approved yet, so no replies |
 | "We were wrong", in public, and the graded list | Corrections yes. The graded list goes through review first |
-| Handle and name | The handle is not chosen |
+| Handle and name | The handle is @trunq_in (owner, 16 December). The publisher in `agast` still posts to @plexiswealth until it is pointed at the new account |
 | A person's account | Not chosen |
 | Do the numbers steer | No |
 | Product posts without a request | Type 7 on a standing plan. Type 8 on request only |
