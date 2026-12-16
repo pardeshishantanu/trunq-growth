@@ -39,7 +39,7 @@ Use these names in public. Each has its own colour (see "Colour").
 | your broker (for where the money is) | our platform, our custody |
 
 - **The word "agent" is not used in any public piece.** The idea still has to come through: someone is working on your money while you are not looking.
-- **"AI":** not in a hook, a tagline or a bio. It may be used in an education piece when it is the honest explanation of how the team works. Never hide or deny that the team is software when the question is asked.
+- **"AI":** not in a hook or a tagline. It may be used where it is the honest description: the X bio, and a piece on how the system works. Never hide or deny that the team is software when the question is asked.
 - The word "elephant" and the mascot's name do not appear in brand lines. The mascot appears in pictures.
 - Words people do not know (mandate, deploy, book, desk, allocation, drawdown) are replaced with plain ones.
 
@@ -121,11 +121,13 @@ Figures in examples in this file are invented to show the form.
 
 ## By channel
 
+X has its own playbook: `teams/channels/x-creator/playbook.md`. It wins on X.
+
 | Channel | Tone moves to | Length | First line does |
 |---|---|---|---|
-| X post | Driest and shortest | 280 characters or fewer | States the fact or the surprise |
-| X thread | Same, with room for the reasoning | 3 to 6 parts | Stands alone |
-| X reply | The tone of the thread, one step calmer | 1 to 3 sentences | Answers the question |
+| X, the desk voice | A person who runs a desk. First person. Few numbers | 120 to 180 characters | Says what happened |
+| X thread | The same | A headline, then 1 to 3 replies. No numbering | Has no figure |
+| X reply | One fact or one disagreement | 1 to 3 sentences | Agrees or disagrees plainly |
 | Instagram carousel | Warmest and simplest | 15 words or fewer on a slide | Makes a person stop |
 | Instagram reel | Spoken, as to one person | 20 to 40 seconds | Says the finding in two seconds |
 | Bio | Plain | One line | Says what Trunq is |

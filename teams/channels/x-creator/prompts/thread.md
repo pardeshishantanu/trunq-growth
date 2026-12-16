@@ -1,18 +1,19 @@
-# Thread
+# The thread
 
-**Needs:** A brief and its source, for an idea with a setup, evidence and a turn.
+**Needs:** A brief, its source, and the data for one chart.
 
-**Gives:** A thread of three to six parts, and a second version of part one.
+**Gives:** A headline, one to three short replies, a chart template and the chart's title.
 
 ## Steps
 
-1. Decide the beats before you write: the hook, the setup, the evidence, what could be wrong, the close. If there are fewer than three beats, write a post.
-2. Number the parts 1/, 2/.
-3. Part one stands alone and states the finding. Write two versions of it.
-4. One beat in each part. Each part makes sense if read alone.
-5. Tie each number to its source and date.
-6. One part says what could be wrong, or what would change the view. Do not leave this out.
-7. The last part closes the idea and carries the disclaimer. A company thread may add one plain pointer to trunq.in.
-8. Run the self-check in `post.md` on each part. Send to `compliance-reviewer`.
+1. Use this only when a sector or the index does something that needs a chart. If one sentence is enough, use `line`.
+2. Write the headline: what happened, with no figure, in one line. Write two versions.
+3. Write one to three short replies. One idea in each. Two figures at most in a reply.
+4. Do not number the parts.
+5. Choose one chart template from the playbook. Put it on one reply, not on the headline.
+6. Write the chart's title as a sentence a person can disagree with. Name the source and the date. Do not change the data.
+7. If the desk said something about this before, one reply says so: "We said on Monday…". Take the earlier post from the story ledger.
+8. The last reply carries the disclaimer.
+9. Run the voice checks in `playbook.md`. Then send to `compliance-reviewer`.
 
-If an input is missing, ask for it. Do not guess. End with the ending card.
+If an input is missing, ask for it. Do not guess. To pass is a correct result: say why in one line. End with the ending card.

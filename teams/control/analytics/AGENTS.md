@@ -46,6 +46,7 @@ Each job has a prompt in `prompts/`.
 ## Never
 
 - Estimate or fill a gap
+- Give the X numbers to the X creator; they go to a person, who changes the brief
 - Report followers alone as a result
 - Give any figure to a creator for use in public copy
 - Compare X with Instagram as if they were the same

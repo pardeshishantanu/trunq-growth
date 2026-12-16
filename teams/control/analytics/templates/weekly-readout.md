@@ -8,6 +8,25 @@
 | Channel | Format | Reach | Engagement | Link clicks | vs average |
 |---|---|---|---|---|---|
 
+## X: the desk counts (targets are in the X playbook)
+| Measure | This week | Target |
+|---|---|---|
+| Typical desk post, characters | | 120 to 180 |
+| Desk posts with no number | | about half |
+| Posts that are a headline with replies | | 1 in 5 |
+| Desk posts that return to an open story | | more than half |
+| Wire share of all posts | | under 1 in 4 |
+| Questions and hedges | | near zero |
+
+## X: growth
+| Count | This week | Last week |
+|---|---|---|
+| Followers (Monday) | | |
+| Reposts, quotes and bookmarks, by post type | | |
+| Impressions on event days against normal days | | |
+
+Set targets after a two-week baseline. The tool does not return follows for each post, or profile visits.
+
 ## Funnel
 | Step | Definition | Window | Count | Of | Source |
 |---|---|---|---|---|---|

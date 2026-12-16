@@ -7,7 +7,7 @@
 ## Steps
 
 1. From the readout, list what earned attention, what did not, and what was rejected and why. Read the "Their words" section of the readout.
-2. Collect candidates. Aim for ten: events of the week, ideas to explain, things Trunq built or changed.
+2. Collect candidates. Aim for ten: events of the week, ideas to explain, things Trunq built or changed. For X, keep index, sector and economy stories only, and rank them: an event day first, then a move larger than typical, then a story that is already open.
 3. Score each candidate with the table below. Drop any candidate with a 1 or 2 on a line.
 4. From what is left, pick three to five. Cover the three pillars across the week. Cover at least two of the three messages in `shared/brand-context.md`.
 5. For each idea write: the pillar, the message it carries, the kind of trunq it touches, the source and date, and why this week.

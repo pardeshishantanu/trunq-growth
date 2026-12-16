@@ -1,32 +1,28 @@
 # X formats
 
-| Shape | When | Rules |
-|---|---|---|
-| Single post | The idea is one clean sentence | 280 characters or fewer, with the disclaimer |
-| Thread, 3 to 6 parts | Setup, evidence and turn are separate beats | Number the parts. Part one stands alone. The last part carries the disclaimer |
-| Reply | Someone asked something we can help with | Help first. No link unless asked |
-| Company post | Something Trunq built, changed or got wrong | Show one real thing. Full disclaimer |
+The full rules are in `../playbook.md`. This is the short form.
 
-## Hooks that fit
+| # | Type | Shape | Numbers | Chart | Disclaimer |
+|---|---|---|---|---|---|
+| 1 | The line | One post, 120 to 180 characters | None, or one | No | Short |
+| 2 | The thread | Headline, then 1 to 3 replies. No numbering | None in the headline. Two at most in a reply | One, on one reply | Short, on the last reply |
+| 3 | The return | A few words, quoting our earlier post | The new total only | Tally, if any | Short |
+| 4 | The look again | One post, quoting the promise | Two at most | Optional | Short |
+| 7 | How the system works | One post, or headline and replies | Two at most | No | Per `shared/compliance.md` |
+| 8 | What we changed | Short thread, or the graded list | Views only. No figures on money | Graded template on Friday | Full |
+| 9 | The reply | One to three sentences | One | No | Short |
 
-- The surprise: what was not expected this week.
-- The plain fact, stated without spin.
-- The wall: two kinds of money that should not be mixed, and why.
-
-## Hooks that do not
-
-- A question as a headline. A countdown. Scarcity. Anything a tip account would write.
+Short disclaimer: `Views, not advice.` Full: `Views, not advice. Not a recommendation to buy or sell any security.`
 
 ## Cadence
 
-Set 16 December 2026: one post each weekday from this role, and one thread a week. The 16:00 market post is separate.
+From the strategy: 12 to 15 posts a week, zero to four a day, no fixed slot. A thread counts as one. To pass is allowed.
 
 ## Look
 
 - Avatar: `shared/brand-kit/social/avatar-800.png`. Link preview: `shared/brand-kit/social/og-image-1200x630.png`.
-- A card image follows "Colour", "Type" and "Pictures" in `shared/brand-context.md`: one ground, content on a white card, Figtree, Ink.
+- Charts are drawn by code from the six templates in the playbook. One highlighted mark; the rest is grey. A source and a date each time.
 
 ## Call to action
 
-- Market and education posts: none.
-- Company posts: one plain line that points to trunq.in, with the full disclaimer.
+None on X. Not on company posts either: the strategy rules it out. At most one post in five carries a link to the site.

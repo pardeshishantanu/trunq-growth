@@ -1,42 +1,28 @@
 # Reply brief
 
-**Needs:** A post or thread on X where a reply from Trunq would help, with the full thread.
+**Needs:** A post on X by an account on the approved list, or a mention of Trunq, with the full post.
 
-**Gives:** A score, and for a 4 or a 5, a brief for `x-creator` `reply-draft`.
+**Gives:** A decision to reply or not, and if yes, a brief for `x-creator` `reply`.
 
 ## Steps
 
-1. Read the whole thread and the replies. Think about it. Do not write a script to do this.
-2. Answer the six questions below. Score the thread 1 to 5.
-3. If the score is 1, 2 or 3, stop. Record the score and the reason.
-4. For a 4 or a 5, choose one reply strategy from the table.
-5. Write the brief: what the person asked, what they or others already tried, the one helpful thing to say, the strategy, and who should post it (the brand or a named person).
-6. Say whether the product may be mentioned. Default: no, unless they asked.
+1. Check the account is on the list that Jay approved. If there is no approved list yet, stop: no replies.
+2. Read the whole post. Think about it. Do not write a script to do this.
+3. Answer the five questions below. Reply only if all five are yes.
+4. Write the brief: what the post says, the desk's view on it from the record, the one fact or the one disagreement to add, and the source of that fact.
+5. Say who should send it: the brand account or a named person.
+6. Mark the time. A reply is worth most in the first 30 minutes after the post.
 
-## Six questions
+## Five questions
 
-1. Is this a question many people have, or one person's odd case?
-2. Does the person have the problem themselves, now?
-3. Is the question about how to think or organise, not which security to pick?
-4. Has someone already given a good answer that the person accepted?
-5. Is this a real person, not a firm's marketing written as a question?
-6. Is the thread fresh enough that a reply will be read?
+1. Is the post about the economy, an index or a sector, and not about one stock?
+2. Does the desk already have a view on it, on record?
+3. Can we add one fact or one disagreement that the post does not have?
+4. Does that fact have a source?
+5. Would the reply be worth reading with our name taken off?
 
-| Score | Meaning |
-|---|---|
-| 5 | A common question, asked now, with no good answer, where we can help with no pitch |
-| 4 | A good question we can help with. Some answers exist |
-| 3 | We could add a little. Not worth a reply |
-| 2 | Already answered, or one person's odd case |
-| 1 | A request for a tip, marketing dressed as a question, or not about this at all |
+## A mention of us
 
-## Reply strategies
-
-| Strategy | Use when |
-|---|---|
-| Explain the idea | Default. The person is confused about a concept. Explain it plainly |
-| Show how to separate | The question is "where should this money go". Explain keeping kinds of money apart, with no product mention |
-| Say what we do not do | The person asks for a tip or a forecast. Say we give none, and say what would help them decide |
-| Point to the product | Only when the person asked about Trunq, or asked for a tool that does this |
+Answer a question. Thank a correction. Do not argue with an insult. The same rule on single stocks applies.
 
 If an input is missing, ask for it. Do not guess. End with the ending card.

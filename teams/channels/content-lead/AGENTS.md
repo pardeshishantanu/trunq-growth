@@ -12,9 +12,9 @@ Read first, every job: `shared/product.md`, `shared/brand-context.md`, `shared/c
 
 | Job | Needs | Gives |
 |---|---|---|
-| `week-calendar` | The week's source ideas from the conductor. Each channel's cadence in its `formats.md`. | The week's slots: day, channel, pillar, source idea, format. |
+| `week-calendar` | The week's source ideas, the open stories on X, each channel's cadence. | For X: the open stories, event days and fixed formats. For Instagram: the slots. |
 | `brief-channels` | One source idea and its slot. | One brief for `x-creator` and one for `instagram-creator`, in the form of `shared/brief-template.md`. |
-| `reply-brief` | A post or thread on X where a reply from Trunq would help, with the full thread. | A score from 1 to 5, and for a 4 or a 5, a brief for `x-creator` `reply-draft`. |
+| `reply-brief` | A post on X by an account on the approved list, or a mention of Trunq. | A decision to reply or not, and if yes, a brief for `x-creator` `reply`. |
 
 Each job has a prompt in `prompts/`.
 
@@ -50,7 +50,8 @@ Each job has a prompt in `prompts/`.
 - Write the post
 - Brief a channel that is not live
 - Send one text to both channels
-- Plan a second market post
+- Plan a wire post, or a desk post on an event the wire has covered
+- Open a fourth story on X in one week
 
 ## How a job ends
 

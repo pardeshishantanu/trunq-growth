@@ -31,8 +31,9 @@ x-creator  instagram-creator
 | One post, thread, carousel or reel | content-lead `brief-channels` | the creator, then review |
 | "Can we say this" | compliance-reviewer | verdict |
 | "Did it work", a number, a tracked link | analytics | conductor |
-| A reply to someone on X | content-lead | x-creator `reply-draft`, then review |
-| The daily market post at 16:00 | not this firm | SOCIAL_PUBLISHER in `agast` drafts it |
+| A reply to someone on X | content-lead `reply-brief` | x-creator `reply`, then review. A person sends it |
+| A wire post on X (the alert, the week) | not this firm | Code in `agast` builds it |
+| A desk post on X | content-lead | x-creator, by the playbook in its folder |
 | Positioning, a new tagline, the brand kit | the owner | `shared/brand-context.md` is updated by hand for now |
 | A website page, SEO, email, a visual asset | conductor | parked: no team yet. Tell the owner what is missing |
 | Paid ads, rewards, influencers, PR | conductor | stop: not allowed before registration |
